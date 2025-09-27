@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+- 🔭 I’m currently studying at Sun Yat-Sen university.
+- 🌱 I’m currently learning physics, maching learning and quantum information and computing.
+- 🤔 I’m new to the github world, so if any friends who would like to contact with me , I'm always glad to make friends with you.
 <!--
 **yuanx57/yuanx57** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
